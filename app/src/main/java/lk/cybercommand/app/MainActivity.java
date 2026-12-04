@@ -95,7 +95,7 @@ public class MainActivity extends Activity {
         para("You receive an unexpected message asking you to sign in through a shortened link. What should you do?");
         String[] opts={"Open it quickly before it expires","Do not use the link; visit the official app or site yourself","Reply with your one-time code"};
         RadioGroup group=new RadioGroup(this);
-        for(String s:opts){RadioButton r=new RadioButton(this);r.setText(s);r.setTextColor(white);r.setPadding(4,10,4,10);group.addView(r);}
+        for(String s:opts){RadioButton r=new RadioButton(this);r.setId(View.generateViewId());r.setText(s);r.setTextColor(white);r.setPadding(4,10,4,10);group.addView(r);}
         content.addView(group);
         button("SUBMIT ANSWER",()->{
             int id=group.getCheckedRadioButtonId();
